@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="snappyFavGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="52%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="snappyFavSheen" x1="8" y1="4" x2="40" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#snappyFavGrad)" />
+  <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="15.25" stroke="url(#snappyFavSheen)" stroke-width="1.5" />
+  <path
+    d="M35.5 14L20.5 34.5H31.5L28.5 50L44.5 29H33.2L35.5 14Z"
+    fill="#ffffff"
+    stroke="#ffffff"
+    stroke-width="1.4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M47.5 15L48.7 18.3L52 19.5L48.7 20.7L47.5 24L46.3 20.7L43 19.5L46.3 18.3L47.5 15Z"
+    fill="#e0f2fe"
+  />
+</svg>
